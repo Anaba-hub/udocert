@@ -1,0 +1,34 @@
+# Dossiers de build
+build/
+dist/
+out/
+
+# Dépendances
+node_modules/
+
+# Fichiers de logs
+*.log
+logs/
+
+# Fichiers de cache
+.cache/
+.parcel-cache/
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.production
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Autres (selon votre projet)
+*.tmp
+*.temp
